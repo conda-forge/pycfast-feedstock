@@ -1,12 +1,12 @@
 context:
-  version: "0.2.2"
+  version: "0.3.0"
 package:
   name: pycfast
   version: ${{ version }}
 
 source:
   url: https://pypi.org/packages/source/p/pycfast/pycfast-${{ version }}.tar.gz
-  sha256: fcbffa485a9656c95576b1dcc39405f575e3f5a8cf419093f273d15135e809a2
+  sha256: 740ec1e7761fcefb9a5e1e5dcf6396b6d854dccc1baac584cf2da6ce484e84d4
 
 build:
   noarch: python
@@ -22,6 +22,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - f90nml >=1.4.5
+    - numpy >=1.23.2
     - pandas >=2.0.0
 
 tests:
