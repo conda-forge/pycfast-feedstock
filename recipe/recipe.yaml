@@ -22,6 +22,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - f90nml >=1.4.5
+    - numpy >=1.23.2
     - pandas >=2.0.0
 
 tests:
